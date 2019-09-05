@@ -2,7 +2,6 @@
 **Implementing a Custom File Provider:**
 
 Let us see how we can implement custom file provider for bespoke requirements.
-
 ------------------------------------------------------------------------
 
 You can implement your own custom provider and pass it to the engine to provide delimiter separated file lines by implementing your own bespoke logic. This could be reading the contents from the datadase or over http, etc.
